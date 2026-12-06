@@ -193,6 +193,16 @@ revoke execute on function public.create_house(text), public.join_house(text), p
 grant execute on function public.create_house(text), public.join_house(text), public.leave_house(uuid),
   public.new_code(uuid), public.purge_deleted(uuid), public.is_member(uuid), public.shares_house(uuid) to authenticated;
 
+-- ---------- sveglia: tiene attivo il database (la chiama Cloudflare ogni 2 giorni) ----------
+create or replace function public.sveglia() returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  perform 1 from public.docs limit 1;
+end;
+$$;
+revoke execute on function public.sveglia() from public;
+grant execute on function public.sveglia() to anon, authenticated;
+
 -- ---------- profilo creato alla registrazione ----------
 create or replace function public.nuovo_utente() returns trigger
 language plpgsql security definer set search_path = public as $$
