@@ -1,5 +1,5 @@
 /* Casa: tiene l'app sul telefono, così si apre anche con poca rete */
-const VERSIONE = 'casa-a04ed39e2e56';
+const VERSIONE = 'casa-9f4deb304021';
 const FILE = ["./", "./index.html", "./catalogo.json", "./vendor/supabase.js", "./manifest.webmanifest", "./img/altro.png", "./img/bagno.png", "./img/calendario.png", "./img/cibo.png", "./img/cucina.png", "./img/faccende.png", "./img/icona-192.png", "./img/icona-512.png", "./img/icona-app.png", "./img/lavanderia.png", "./img/pasti.png", "./img/pulizie.png", "./img/scorte.png", "./img/spesa.png", "./img/spesefisse.png", "./img/todo.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(FILE)).then(() => self.skipWaiting()));

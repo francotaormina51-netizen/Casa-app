@@ -1,4 +1,4 @@
-# Casa
+# DailyHome
 
 Sito per gestire la casa: scorte, spesa, liste, calendario, pasti, spese fisse e faccende.
 

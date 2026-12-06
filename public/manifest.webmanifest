@@ -1,6 +1,6 @@
 {
- "name": "Casa",
- "short_name": "Casa",
+ "name": "DailyHome",
+ "short_name": "DailyHome",
  "lang": "it",
  "start_url": "./",
  "scope": "./",

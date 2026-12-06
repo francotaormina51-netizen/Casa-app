@@ -35,7 +35,7 @@ def costruisci(out: Path, finta: bool):
     for p in (BASE / "img").glob("*.png"):
         shutil.copy(p, out / "img" / p.name)
     manifest = {
-        "name": "Casa", "short_name": "Casa", "lang": "it", "start_url": "./", "scope": "./",
+        "name": "DailyHome", "short_name": "DailyHome", "lang": "it", "start_url": "./", "scope": "./",
         "display": "standalone", "background_color": "#FBF1EA", "theme_color": "#FBF1EA",
         "icons": [
             {"src": "img/icona-192.png", "sizes": "192x192", "type": "image/png"},

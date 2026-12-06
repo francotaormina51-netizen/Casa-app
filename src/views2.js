@@ -584,7 +584,7 @@ VIEWS.impostazioni = () => {
       ${sItem('⬇️', 'Scarica i dati della casa', '<span class="chip small grey">beta</span>', 'scarica')}
       ${sItem('⬆️', 'Carica i dati da un file', '<span class="chip small grey">beta</span>', 'carica')}
       ${sItem('🛡️', 'Privacy', '', 'soon', `data-msg="${PRESTO}"`)}
-      ${sItem('❓', 'Aiuto', '', 'soon', `data-msg="${PRESTO}"`)}</div>`;
+      ${sItem('✉️', 'Contattaci', esc(CONTATTO), 'contattaci')}</div>`;
 };
 ACT.notif = el => { const k = el.dataset.k; notifiche[k] = !notifiche[k]; render(); toast('Le notifiche arriveranno con la versione per il pubblico', { info: true }); };
 

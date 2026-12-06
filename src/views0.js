@@ -59,7 +59,7 @@ function casaSvg(casa, i) {
 const heroAccesso = () => `<div class="hero"><img src="img/scorte.png" alt=""><img src="img/spesa.png" alt=""><img src="img/pasti.png" alt=""></div>`;
 let MSG_ACCESSO = null;
 VIEWS.accedi = () => `<div class="welcome">${heroAccesso()}
-  <h1>Casa</h1><p>Accedi per vedere le tue case.</p>
+  <h1>DailyHome</h1><p>Accedi per vedere le tue case.</p>
   <form data-form="accedi" class="card" style="padding:18px">
     <div class="field"><label for="acEmail">Email</label><input class="inp" id="acEmail" name="email" type="email" autocomplete="email" required></div>
     <div class="field"><label for="acPw">Password</label><input class="inp" id="acPw" name="password" type="password" autocomplete="current-password" required></div>
@@ -67,6 +67,7 @@ VIEWS.accedi = () => `<div class="welcome">${heroAccesso()}
     <button type="button" class="linkbtn" data-act="go" data-to="password">Password dimenticata?</button>
   </form>
   <button class="linkbtn" data-act="go" data-to="registrati" style="margin-top:14px">Non hai un account? <b>Registrati</b></button>
+  ${contattaci()}
 </div>`;
 FORM.accedi = (f, fd) => conAttesa(f, async () => {
   await API.signIn(String(fd.get('email') || '').trim(), String(fd.get('password') || ''));

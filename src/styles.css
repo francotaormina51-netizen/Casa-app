@@ -430,3 +430,6 @@ body { padding-top: env(safe-area-inset-top); padding-left: env(safe-area-inset-
 .sticky-bottom { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
 #toast { bottom: calc(24px + env(safe-area-inset-bottom)); }
 .sh { padding-bottom: calc(28px + env(safe-area-inset-bottom)); max-height: calc(92vh - env(safe-area-inset-top)); }
+
+.contatto { text-align: center; color: var(--muted); font-weight: 600; font-size: 14px; margin: 18px 0 0; }
+.contatto a { color: var(--coral2); font-weight: 800; text-decoration: none; }

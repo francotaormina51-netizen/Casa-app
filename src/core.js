@@ -551,6 +551,10 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet()
 ACT.closeSheet = () => closeSheet();
 ACT.back = () => go(parentOf(route));
 ACT.go = el => go(el.dataset.to);
+/* ---------- contatti ---------- */
+const CONTATTO = 'info@dailyhomeapp.com';
+const contattaci = () => `<p class="contatto">Hai bisogno di aiuto? <a href="mailto:${CONTATTO}">Contattaci</a></p>`;
+ACT.contattaci = () => { location.href = 'mailto:' + CONTATTO; };
 ACT.soon = el => toast(el.dataset.msg || 'Disponibile in una prossima versione', { info: true });
 
 /* ================= Avvio ================= */
